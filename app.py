@@ -332,30 +332,36 @@ SKILLS = [
 #   "link"        -> OPTIONAL URL (GitHub repo, certificate...). "" hides it.
 #   "link_label"  -> text of that link, e.g. "GitHub" or "Certificate"
 EXPERIENCE = [
-    {
-        "position": "Data Visualization Intern",
-        "organisation": "Infosys Springboard",
-        "duration": "Aug 6, 2025 – Oct 10, 2025",
-        "description": [
-            "Developed interactive Power BI dashboards analyzing global tourism trends, passenger traffic, and tourism revenue across countries and regions.",
-            "Built dynamic filters and visualizations to compare tourism patterns across countries, regions, and seasons, enabling faster identification of demand trends.",
-            "Analyzed tourism datasets to identify destination trends, holiday patterns, and economic indicators.",
-        ],
-        "tools": [],
-        "link": "https://github.com/PranavRaskar/Interactive-Data-Visualization-of-Global-Travel-and-Holidays/tree/main",
-        "link_label": "GitHub",
-    },
-    {
-        "position": "Data & Business Analytics Training",
-        "organisation": "TechTip24",
-        "duration": "Sep 4, 2025",
-        "description": [
-            "Completed hands-on training in Power BI, SQL, Tableau, data cleaning, exploratory analysis, and dashboard development through end-to-end analytics projects.",
-        ],
-        "tools": [],
-        "link": "https://www.linkedin.com/feed/update/urn:li:activity:7370447095952031744/",
-        "link_label": "Certificate",
-    },
+    
+{
+    "position": "Data Visualization Intern",
+    "organisation": "Infosys Springboard",
+    "duration": "Aug 6, 2025 – Oct 10, 2025",
+    "description": [
+        "Collaborated in a 13-member team on a global tourism analytics project, primarily developing Power BI dashboards and sharing progress through weekly review meetings.",
+        "Developed a 4-page interactive dashboard analyzing 34.68M passengers (2010–2019), covering overview, holiday impact, economic impact, and Q&A.",
+        "Designed KPI cards, charts, treemaps, and Year, Country, and Type slicers to compare passenger trends, destinations, holiday types, and seasonal patterns.",
+        "Identified the USA (7.1M) and China (4.1M) as top markets, with a 49% domestic and 51% international split, and North America leading at 35%."
+    ],
+    "tools": ["Power BI", "Power Query", "Data Visualization"],
+    "link": "https://github.com/PranavRaskar/Interactive-Data-Visualization-of-Global-Travel-and-Holidays/tree/main",
+    "link_label": "GitHub"
+}
+,
+   
+{
+    "position": "Data Analytics Trainee",
+    "organisation": "AccioJob",
+    "duration": "Jun 20, 2026 – Present",
+    "description": [
+        "Acquired practical knowledge of SQL, Advanced Excel, Python, and Power BI through structured training and hands-on exercises.",
+        "Applied data cleaning, data transformation, and exploratory data analysis (EDA) techniques to prepare and analyze real-world datasets.",
+        "Developed analytics projects using Excel, SQL, Python, and Power BI to identify trends, analyze business problems, and generate data-driven insights."
+    ],
+    "tools": ["SQL", "Advanced Excel", "Python", "Power BI"],
+
+}
+,
     # ADD YOUR NEW EXPERIENCE BLOCK HERE
 ]
 
