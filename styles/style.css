@@ -39,7 +39,7 @@
   --radius: 1.5rem;
 }
 
-html { font-size: clamp(15px, 0.3vw + 10.5px, 19px); }
+html { font-size: clamp(14px, 0.25vw + 10px, 17px); }
 
 /* ==========================================================================
    STREAMLIT OVERRIDES  (hide Streamlit's own chrome; safe to leave alone)
